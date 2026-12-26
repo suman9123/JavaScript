@@ -21,7 +21,7 @@ let value; // undefined datatype
 
 // those are non-premitive datatype  1) object, 2) array, 3) function
 
-console.log(typeof age) // we can know the datatype 
+console.log(typeof age) // we can know the datatype , age is number
 
 console.log(typeof null) // it will return object
 
