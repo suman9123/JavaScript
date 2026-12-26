@@ -18,14 +18,14 @@ we are not use var cz of issue in block scope and functional scope
 //accountId = 2;  [this is not possible because we can't change const data]
 
 gmail = "sc@gmail.com";
-accountName = "Bristhi";
-accountCity = "Delhi";
+accountName = "Brishti";
+accountCity = "kolkata";
 
 console.log(accountId);
  
 
 // in this situation every data was change cz we reassign the value
 
-console.table([accountId, gmail, accountName, accountCity, accountState])
+console.table([accountId, gmail, accountName, accountCity, accountState]) // we can show all data in table format , easy to read all data
 
 
