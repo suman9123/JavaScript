@@ -52,8 +52,10 @@ console.log(str1 + str2);
 console.log(2 + 2); // 4 (this is a basic addition)
 
 console.log(2 + "2"); // 22 (cz 1st 2 is a number but 2nd 2 is a string so js add a number and a string and give the output 22)
+// This process is called String Concatenation.
 
 console.log("2" + 2); // 22 (here is sm2sm like previousone, but small difference is js convert the 2nd digit into a string that's it)
+// The important thing: It doesn't matter whether the string comes first or second.
 
 console.log(2 + 2 + "2"); //42 (here is a small tricky part, js consider 1st 2 digits as a number and last number is a string for that 2+2 =4 and add 2 ass a string)
 
