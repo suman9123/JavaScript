@@ -26,3 +26,42 @@ console.log(typeof age) // we can know the datatype , age is number
 console.log(typeof null) // it will return object
 
 console.log(typeof undefined)  // it will return undefined
+
+
+
+//***************************************************** Heap Memory, Stack Memory **********************************************************
+
+// note: Stack (Premitive DataType), Heap (Non Premitive DataType)
+
+let myName = "Suman";
+let userName = myName;
+
+console.log("userName: "+userName); // Suman
+
+userName = "Brishti";
+
+console.log("myName: "+myName);  // Suman
+console.log("userName: "+userName); // Brishti
+
+// -------------------------------------------------
+
+let userOne = {
+    name : " Suman Chakraborty",
+    city: "Howrah"
+}
+
+console.log("userOne city: "+userOne.city); // Howrah
+
+
+let userTwo = userOne;
+
+userTwo.city = "kolkata"
+
+console.log("userOne city: "+userOne.city); // kolkata
+console.log("userTwo city: "+userTwo.city); //kolkata
+
+
+
+
+
+
